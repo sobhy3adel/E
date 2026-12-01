@@ -1,0 +1,8 @@
+{
+  "name": "PPT — Interactive 3D Educational Suite Showcase",
+  "description": "Cinematic 3D interactive showcase of PPT educational software for teachers: PPT Exam Generator, PPT LAB interactive science simulations, and PPT BeAK live exams & quiz games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
